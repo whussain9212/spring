@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+     <!--1. Constructor injection   -->
+    <bean id="constructorInjection" class="com.whussain.springcore.MyBean">
+        <constructor-arg value="Constructor injection"></constructor-arg>
+    </bean>
+    <bean id="dependecyBeanConstructorInjection" class="com.whussain.springcore.ClassDependentOnMyBean">
+        <constructor-arg ref="constructorInjection"></constructor-arg>
+    </bean>
+
+    <!--2 Setter Injection.-->
+    <bean id="myBean" class="com.whussain.springcore.MyBean">
+        <property name="property" value="Hello, Wahid using setter Injection!" />
+    </bean>
+    <bean id="dependencyBean" class="com.whussain.springcore.ClassDependentOnMyBean">
+       <property name="myBean" ref="myBean"></property>
+
+    </bean>
+
+</beans>

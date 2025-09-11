@@ -1,4 +1,4 @@
-package com.whussain.spring;
+package com.whussain.springcore;
 
 import junit.framework.Test;
 import junit.framework.TestCase;

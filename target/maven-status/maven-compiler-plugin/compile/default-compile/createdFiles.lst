@@ -1,0 +1,10 @@
+com/whussain/springjdbc/SpringJDBCMain.class
+com/whussain/springjdbc/Student.class
+com/whussain/springcore/hola/Message.class
+com/whussain/springjdbc/StudentMapper.class
+com/whussain/springcore/MyBean.class
+com/whussain/springcore/hola/Test.class
+com/whussain/springcore/App.class
+com/whussain/springcore/ClassDependentOnMyBean.class
+com/whussain/springjdbc/StudentJDBCTemplate.class
+com/whussain/springjdbc/StudentDAO.class
